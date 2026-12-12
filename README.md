@@ -6,26 +6,20 @@
   </picture>
 </div>
 
----
+### About
 
-### About Me
+Turning interesting ideas into real products.
 
-I enjoy exploring interesting ideas and turning them into real products.
-
-- Currently working on **a system that accurately predicts your life after 5 years.**
-- Constantly learning **Python, advanced backend architecture, and applied AI.**
-- Open to **entry-level Software Engineering roles.**
-
----
+- **Building** — a system that predicts your life after 5 years
+- **Exploring** — Python, backend architecture, and applied AI
+- **Open to** — entry-level Software Engineering roles
 
 ### Selected Works
 
-| Project | Description | Tech Stack |
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[Afterfiveyears.life](https://afterfiveyears.life)** | A platform for analyzing and reflecting on your life decisions. | `Python` `Django` `DRF` `React` |
-| **[StackX](https://stackxapp.com)** | A place where finding the right AI workflows and systems becomes easy. | `React` `TypeScript` `SQLite` |
-| **[Personal Portfolio](https://nisarg.works)** | My personal digital garden showcasing my projects, skills, and journey. | `React` `Vite` `CSS` `Framer` |
-
----
+| **[Afterfiveyears.life](https://afterfiveyears.life)** | Analyze and reflect on your life decisions. | `Python` `Django` `DRF` `React` |
+| **[StackX](https://stackxapp.com)** | Discover practical AI workflows and systems. | `React` `TypeScript` `SQLite` |
+| **[nisarg.works](https://nisarg.works)** | Personal digital garden — projects, writing, and experiments. | `React` `Vite` `Framer` |
 
 <p align="center"><sub>Auto-updated live via GitHub Actions</sub></p>
