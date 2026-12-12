@@ -6,7 +6,7 @@
   </picture>
 </div>
 
-Turning curious ideas into real products. Open to entry-level Software Engineering roles.
+Turning curious ideas into real products. Open to Software Engineering roles.
 
 - **[Afterfiveyears.life](https://afterfiveyears.life)** — predict and reflect on your life 5 years ahead
 - **[StackX](https://stackxapp.com)** — curated AI workflows and systems
