@@ -6,6 +6,8 @@
   </picture>
 </div>
 
+I enjoy exploring interesting ideas and turning them into real products — currently digging deeper into Python, backend architecture, and applied AI. Always open to thoughtful conversations and entry-level Software Engineering roles.
+
 ### Selected Projects
 
 | Project | Description | Stack |
@@ -14,4 +16,4 @@
 | **[StackX](https://stackxapp.com)** | Curated discovery for practical AI workflows and systems. | `React` `TypeScript` `SQLite` |
 | **[nisarg.works](https://nisarg.works)** | Personal digital garden showcasing projects, writing, and experiments. | `React` `Vite` `Framer` |
 
-<p align="center"><sub>Open to Software Engineering roles · Auto-updated via GitHub Actions</sub></p>
+<p align="center"><sub>Auto-updated live via GitHub Actions</sub></p>
