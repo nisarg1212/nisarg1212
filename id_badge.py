@@ -554,7 +554,7 @@ def generate_svg(filename, is_dark, mode, uptime, ist_time, stats):
         f'  <line x1="488" y1="386" x2="960" y2="386" stroke="{border}"/>',
         f'  <text x="422" y="414" font-size="13.5">{justify_dots("Web", "nisarg.works", 72)}</text>',
         f'  <text x="422" y="436" font-size="13.5">{justify_dots("LinkedIn", "linkedin.com/in/nisarg1212", 72)}</text>',
-        f'  <text x="422" y="458" font-size="13.5">{justify_dots("Email", "nisargbhatt48@gmail.com", 72)}</text>',
+        f'  <text x="422" y="458" font-size="13.5">{justify_dots("X", "x.com/nisarg_1212", 72)}</text>',
         f'  <text x="422" y="480" font-size="13.5">{justify_dots("Discord", "nisarg.1212", 72)}</text>',
         "</svg>",
     ])
