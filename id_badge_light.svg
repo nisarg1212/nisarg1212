@@ -36,7 +36,7 @@
     <text x="51" y="527" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">[0] main</text>
     <text x="102" y="527" font-size="12"><tspan fill="#0969da">nisarg</tspan><tspan fill="#57606a">@</tspan><tspan fill="#1a7f37">1212</tspan><tspan fill="#57606a">:~$</tspan></text>
     <rect x="202" y="516" width="7" height="14" rx="1" fill="#0969da" class="cursor"/>
-    <text x="964" y="527" font-size="11.5" fill="#57606a" text-anchor="end">05:45 IST  │  UTF-8  │  github.com/nisarg1212</text>
+    <text x="964" y="527" font-size="11.5" fill="#57606a" text-anchor="end">09:44 IST  │  UTF-8  │  github.com/nisarg1212</text>
   </g>
 
   <text x="18" y="52" font-size="9.8" fill="#24292f">
@@ -93,54 +93,57 @@
 
   <text x="422" y="210" font-size="13.5" font-weight="700" fill="#8250df">Telemetry</text>
   <line x1="504" y1="206" x2="960" y2="206" stroke="#d0d7de"/>
-  <text x="422" y="234" font-size="13.5"><tspan class="key">Repos</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="val">33</tspan></text>
+  <text x="422" y="234" font-size="13.5"><tspan class="key">Repos</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="val">46</tspan></text>
   <text x="690" y="234" font-size="13.5" fill="#d0d7de">│</text>
   <text x="708" y="234" font-size="13.5"><tspan class="key">Stars</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="val">10</tspan></text>
-  <text x="422" y="256" font-size="13.5"><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ............... </tspan><tspan class="val">741</tspan></text>
+  <text x="422" y="256" font-size="13.5"><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ............... </tspan><tspan class="val">489</tspan></text>
   <text x="690" y="256" font-size="13.5" fill="#d0d7de">│</text>
   <text x="708" y="256" font-size="13.5"><tspan class="key">Followers</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="val">1</tspan></text>
-  <text x="422" y="278" font-size="13.5"><tspan class="key">Pull Req</tspan>:<tspan class="cc"> .................... </tspan><tspan class="val">71</tspan></text>
+  <text x="422" y="278" font-size="13.5"><tspan class="key">Pull Req</tspan>:<tspan class="cc"> .................... </tspan><tspan class="val">12</tspan></text>
   <text x="690" y="278" font-size="13.5" fill="#d0d7de">│</text>
-  <text x="708" y="278" font-size="13.5"><tspan class="key">Issues</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="val">16</tspan></text>
+  <text x="708" y="278" font-size="13.5"><tspan class="key">Issues</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="val">4</tspan></text>
 
   <text x="422" y="306" font-size="13.5" fill="#953800">Activity (24w)</text>
-    <rect x="562.0" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
-    <rect x="578.8" y="304.3" width="11" height="4.7" rx="1.5" fill="#1a7f37"/>
-    <rect x="595.7" y="301.0" width="11" height="8.0" rx="1.5" fill="#1a7f37"/>
-    <rect x="612.5" y="305.0" width="11" height="4.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="562.0" y="296.8" width="11" height="12.2" rx="1.5" fill="#0969da"/>
+    <rect x="578.8" y="300.7" width="11" height="8.3" rx="1.5" fill="#1a7f37"/>
+    <rect x="595.7" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
+    <rect x="612.5" y="295.8" width="11" height="13.2" rx="1.5" fill="#0969da"/>
     <rect x="629.3" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
-    <rect x="646.1" y="299.0" width="11" height="10.0" rx="1.5" fill="#1a7f37"/>
-    <rect x="663.0" y="297.0" width="11" height="12.0" rx="1.5" fill="#0969da"/>
-    <rect x="679.8" y="303.0" width="11" height="6.0" rx="1.5" fill="#1a7f37"/>
-    <rect x="696.6" y="304.3" width="11" height="4.7" rx="1.5" fill="#1a7f37"/>
-    <rect x="713.4" y="300.3" width="11" height="8.7" rx="1.5" fill="#1a7f37"/>
-    <rect x="730.3" y="295.0" width="11" height="14.0" rx="1.5" fill="#0969da"/>
-    <rect x="747.1" y="298.3" width="11" height="10.7" rx="1.5" fill="#1a7f37"/>
-    <rect x="763.9" y="303.7" width="11" height="5.3" rx="1.5" fill="#1a7f37"/>
-    <rect x="780.7" y="302.3" width="11" height="6.7" rx="1.5" fill="#1a7f37"/>
-    <rect x="797.6" y="299.7" width="11" height="9.3" rx="1.5" fill="#1a7f37"/>
-    <rect x="814.4" y="296.3" width="11" height="12.7" rx="1.5" fill="#0969da"/>
-    <rect x="831.2" y="301.7" width="11" height="7.3" rx="1.5" fill="#1a7f37"/>
-    <rect x="848.0" y="305.0" width="11" height="4.0" rx="1.5" fill="#1a7f37"/>
-    <rect x="864.9" y="297.7" width="11" height="11.3" rx="1.5" fill="#1a7f37"/>
-    <rect x="881.7" y="293.0" width="11" height="16.0" rx="1.5" fill="#0969da"/>
-    <rect x="898.5" y="299.0" width="11" height="10.0" rx="1.5" fill="#1a7f37"/>
-    <rect x="915.3" y="301.0" width="11" height="8.0" rx="1.5" fill="#1a7f37"/>
-    <rect x="932.2" y="296.3" width="11" height="12.7" rx="1.5" fill="#0969da"/>
-    <rect x="949.0" y="299.7" width="11" height="9.3" rx="1.5" fill="#1a7f37"/>
+    <rect x="646.1" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="663.0" y="305.9" width="11" height="3.1" rx="1.5" fill="#1a7f37"/>
+    <rect x="679.8" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="696.6" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
+    <rect x="713.4" y="305.9" width="11" height="3.1" rx="1.5" fill="#1a7f37"/>
+    <rect x="730.3" y="305.5" width="11" height="3.5" rx="1.5" fill="#1a7f37"/>
+    <rect x="747.1" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="763.9" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
+    <rect x="780.7" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="797.6" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="814.4" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
+    <rect x="831.2" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
+    <rect x="848.0" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="864.9" y="305.9" width="11" height="3.1" rx="1.5" fill="#1a7f37"/>
+    <rect x="881.7" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
+    <rect x="898.5" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
+    <rect x="915.3" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="932.2" y="293.0" width="11" height="16.0" rx="1.5" fill="#0969da"/>
+    <rect x="949.0" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
 
   <text x="422" y="338" font-size="13.5" fill="#953800">Languages</text>
   <g clip-path="url(#langClip)">
-      <rect x="562.0" y="330" width="242.8" height="8" fill="#3572A5"/>
-      <rect x="804.8" y="330" width="87.6" height="8" fill="#3178c6"/>
-      <rect x="892.3" y="330" width="67.7" height="8" fill="#f1e05a"/>
+      <rect x="562.0" y="330" width="163.2" height="8" fill="#3178c6"/>
+      <rect x="725.2" y="330" width="111.4" height="8" fill="#f1e05a"/>
+      <rect x="836.6" y="330" width="75.6" height="8" fill="#3572A5"/>
+      <rect x="912.2" y="330" width="47.8" height="8" fill="#e34c26"/>
   </g>
-    <circle cx="426.0" cy="356" r="3.5" fill="#3572A5"/>
-    <text x="434.0" y="360" font-size="11.5" fill="#57606a">Python 61%</text>
-    <circle cx="527.0" cy="356" r="3.5" fill="#3178c6"/>
-    <text x="535.0" y="360" font-size="11.5" fill="#57606a">TypeScript 22%</text>
-    <circle cx="656.4" cy="356" r="3.5" fill="#f1e05a"/>
-    <text x="664.4" y="360" font-size="11.5" fill="#57606a">JavaScript 17%</text>
+    <circle cx="426.0" cy="356" r="3.5" fill="#3178c6"/>
+    <text x="434.0" y="360" font-size="11.5" fill="#57606a">TypeScript 41%</text>
+    <circle cx="555.4" cy="356" r="3.5" fill="#f1e05a"/>
+    <text x="563.4" y="360" font-size="11.5" fill="#57606a">JavaScript 28%</text>
+    <circle cx="684.8" cy="356" r="3.5" fill="#3572A5"/>
+    <text x="692.8" y="360" font-size="11.5" fill="#57606a">Python 19%</text>
+    <circle cx="785.8" cy="356" r="3.5" fill="#e34c26"/>
+    <text x="793.8" y="360" font-size="11.5" fill="#57606a">HTML 12%</text>
 
   <text x="422" y="390" font-size="13.5" font-weight="700" fill="#8250df">Contact</text>
   <line x1="488" y1="386" x2="960" y2="386" stroke="#d0d7de"/>
