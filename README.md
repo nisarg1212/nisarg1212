@@ -10,6 +10,6 @@ Turning curious ideas into real products. Open to Software Engineering & similar
 
 - **[Afterfiveyears.life](https://afterfiveyears.life)** — predict and reflect on your life 5 years ahead
 - **[StackX](https://stackxapp.com)** — curated AI workflows and systems
-- **[nisarg.works](https://nisarg.works)** — personal digital garden
+- **[nisarg.works](https://nisarg.works)** — portfolio
 
 <p align="center"><sub>Auto-updated live via GitHub Actions</sub></p>
