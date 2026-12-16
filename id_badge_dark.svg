@@ -36,7 +36,7 @@
     <text x="51" y="527" font-size="11" font-weight="700" fill="#0d1117" text-anchor="middle">[0] main</text>
     <text x="102" y="527" font-size="12"><tspan fill="#58a6ff">nisarg</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">1212</tspan><tspan fill="#8b949e">:~$</tspan></text>
     <rect x="202" y="516" width="7" height="14" rx="1" fill="#58a6ff" class="cursor"/>
-    <text x="964" y="527" font-size="11.5" fill="#8b949e" text-anchor="end">19:19 IST  │  UTF-8  │  github.com/nisarg1212</text>
+    <text x="964" y="527" font-size="11.5" fill="#8b949e" text-anchor="end">13:57 IST  │  UTF-8  │  github.com/nisarg1212</text>
   </g>
 
   <text x="18" y="52" font-size="9.8" fill="#c9d1d9">
@@ -86,7 +86,7 @@
   <text x="422" y="66" font-size="13.5" font-weight="700"><tspan fill="#58a6ff">nisarg</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">1212</tspan></text>
   <line x1="518" y1="62" x2="960" y2="62" stroke="#30363d"/>
   <text x="422" y="92" font-size="13.5"><tspan class="key">Role</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="val">Software Engineer · Systems &amp; AI</tspan></text>
-  <text x="422" y="114" font-size="13.5"><tspan class="key">Uptime</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="val">22 yrs, 0 mos, 3 days</tspan></text>
+  <text x="422" y="114" font-size="13.5"><tspan class="key">Uptime</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="val">22 yrs, 0 mos, 4 days</tspan></text>
   <text x="422" y="136" font-size="13.5"><tspan class="key">Location</tspan>:<tspan class="cc"> ............................................. </tspan><tspan class="val">India (UTC+5:30)</tspan></text>
   <text x="422" y="158" font-size="13.5"><tspan class="key">Stack</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="val">Python · Django · FastAPI · React · TS</tspan></text>
   <text x="422" y="180" font-size="13.5"><tspan class="key">Off-Keyboard</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="val">Running · Philosophy · Chess</tspan></text>
