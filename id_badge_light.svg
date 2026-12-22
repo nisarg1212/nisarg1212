@@ -36,7 +36,7 @@
     <text x="51" y="527" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">[0] main</text>
     <text x="102" y="527" font-size="12"><tspan fill="#0969da">nisarg</tspan><tspan fill="#57606a">@</tspan><tspan fill="#1a7f37">1212</tspan><tspan fill="#57606a">:~$</tspan></text>
     <rect x="202" y="516" width="7" height="14" rx="1" fill="#0969da" class="cursor"/>
-    <text x="964" y="527" font-size="11.5" fill="#57606a" text-anchor="end">20:20 IST  │  UTF-8  │  github.com/nisarg1212</text>
+    <text x="964" y="527" font-size="11.5" fill="#57606a" text-anchor="end">05:50 IST  │  UTF-8  │  github.com/nisarg1212</text>
   </g>
 
   <text x="18" y="52" font-size="9.8" fill="#24292f">
@@ -86,7 +86,7 @@
   <text x="422" y="66" font-size="13.5" font-weight="700"><tspan fill="#0969da">nisarg</tspan><tspan fill="#57606a">@</tspan><tspan fill="#1a7f37">1212</tspan></text>
   <line x1="518" y1="62" x2="960" y2="62" stroke="#d0d7de"/>
   <text x="422" y="92" font-size="13.5"><tspan class="key">Role</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="val">Software Engineer · Systems &amp; AI</tspan></text>
-  <text x="422" y="114" font-size="13.5"><tspan class="key">Uptime</tspan>:<tspan class="cc"> .......................................... </tspan><tspan class="val">22 yrs, 0 mos, 9 days</tspan></text>
+  <text x="422" y="114" font-size="13.5"><tspan class="key">Uptime</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="val">22 yrs, 0 mos, 10 days</tspan></text>
   <text x="422" y="136" font-size="13.5"><tspan class="key">Location</tspan>:<tspan class="cc"> ............................................. </tspan><tspan class="val">India (UTC+5:30)</tspan></text>
   <text x="422" y="158" font-size="13.5"><tspan class="key">Stack</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="val">Python · Django · FastAPI · React · TS</tspan></text>
   <text x="422" y="180" font-size="13.5"><tspan class="key">Off-Keyboard</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="val">Running · Philosophy · Chess</tspan></text>
@@ -96,7 +96,7 @@
   <text x="422" y="234" font-size="13.5"><tspan class="key">Repos</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="val">47</tspan></text>
   <text x="690" y="234" font-size="13.5" fill="#d0d7de">│</text>
   <text x="708" y="234" font-size="13.5"><tspan class="key">Stars</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="val">49</tspan></text>
-  <text x="422" y="256" font-size="13.5"><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ............... </tspan><tspan class="val">501</tspan></text>
+  <text x="422" y="256" font-size="13.5"><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ............... </tspan><tspan class="val">503</tspan></text>
   <text x="690" y="256" font-size="13.5" fill="#d0d7de">│</text>
   <text x="708" y="256" font-size="13.5"><tspan class="key">Followers</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="val">2</tspan></text>
   <text x="422" y="278" font-size="13.5"><tspan class="key">Pull Req</tspan>:<tspan class="cc"> .................... </tspan><tspan class="val">14</tspan></text>
@@ -104,9 +104,9 @@
   <text x="708" y="278" font-size="13.5"><tspan class="key">Issues</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="val">5</tspan></text>
 
   <text x="422" y="306" font-size="13.5" fill="#953800">Activity (24w)</text>
-    <rect x="562.0" y="301.0" width="11" height="8.0" rx="1.5" fill="#1a7f37"/>
+    <rect x="562.0" y="301.2" width="11" height="7.8" rx="1.5" fill="#1a7f37"/>
     <rect x="578.8" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
-    <rect x="595.7" y="296.3" width="11" height="12.7" rx="1.5" fill="#0969da"/>
+    <rect x="595.7" y="296.6" width="11" height="12.4" rx="1.5" fill="#0969da"/>
     <rect x="612.5" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
     <rect x="629.3" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
     <rect x="646.1" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
@@ -126,7 +126,7 @@
     <rect x="881.7" y="307.0" width="11" height="2" rx="1" fill="#d0d7de"/>
     <rect x="898.5" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
     <rect x="915.3" y="293.0" width="11" height="16.0" rx="1.5" fill="#0969da"/>
-    <rect x="932.2" y="303.3" width="11" height="5.7" rx="1.5" fill="#1a7f37"/>
+    <rect x="932.2" y="303.4" width="11" height="5.6" rx="1.5" fill="#1a7f37"/>
     <rect x="949.0" y="306.0" width="11" height="3.0" rx="1.5" fill="#1a7f37"/>
 
   <text x="422" y="338" font-size="13.5" fill="#953800">Languages</text>
