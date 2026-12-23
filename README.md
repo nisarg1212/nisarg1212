@@ -8,8 +8,8 @@
 
 Turning curious ideas into real products. Open to Software Engineering & similar roles (preferably remote).
 
-- **[Afterfiveyears.life](https://afterfiveyears.life)** — predict and reflect on your life 5 years ahead
-- **[StackX](https://stackxapp.com)** — curated AI workflows and systems
+- **[Afterfiveyears.life](https://afterfiveyears.life)** — See the future your current path is quietly building
+- **[StackX](https://stackxapp.com/cli)** — Local-first AI config auditor
 - **[nisarg.works](https://nisarg.works)** — portfolio
 
 <p align="center"><sub>Auto-updated live via GitHub Actions</sub></p>
