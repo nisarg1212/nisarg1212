@@ -36,7 +36,7 @@
     <text x="51" y="527" font-size="11" font-weight="700" fill="#0d1117" text-anchor="middle">[0] main</text>
     <text x="102" y="527" font-size="12"><tspan fill="#58a6ff">nisarg</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">1212</tspan><tspan fill="#8b949e">:~$</tspan></text>
     <rect x="202" y="516" width="7" height="14" rx="1" fill="#58a6ff" class="cursor"/>
-    <text x="964" y="527" font-size="11.5" fill="#8b949e" text-anchor="end">19:08 IST  │  UTF-8  │  github.com/nisarg1212</text>
+    <text x="964" y="527" font-size="11.5" fill="#8b949e" text-anchor="end">04:12 IST  │  UTF-8  │  github.com/nisarg1212</text>
   </g>
 
   <text x="18" y="52" font-size="9.8" fill="#c9d1d9">
@@ -86,7 +86,7 @@
   <text x="422" y="66" font-size="13.5" font-weight="700"><tspan fill="#58a6ff">nisarg</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#3fb950">1212</tspan></text>
   <line x1="518" y1="62" x2="960" y2="62" stroke="#30363d"/>
   <text x="422" y="92" font-size="13.5"><tspan class="key">Role</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="val">Software Engineer · Systems &amp; AI</tspan></text>
-  <text x="422" y="114" font-size="13.5"><tspan class="key">Uptime</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="val">22 yrs, 0 mos, 12 days</tspan></text>
+  <text x="422" y="114" font-size="13.5"><tspan class="key">Uptime</tspan>:<tspan class="cc"> ......................................... </tspan><tspan class="val">22 yrs, 0 mos, 13 days</tspan></text>
   <text x="422" y="136" font-size="13.5"><tspan class="key">Location</tspan>:<tspan class="cc"> ............................................. </tspan><tspan class="val">India (UTC+5:30)</tspan></text>
   <text x="422" y="158" font-size="13.5"><tspan class="key">Stack</tspan>:<tspan class="cc"> .......................... </tspan><tspan class="val">Python · Django · FastAPI · React · TS</tspan></text>
   <text x="422" y="180" font-size="13.5"><tspan class="key">Off-Keyboard</tspan>:<tspan class="cc"> ............................. </tspan><tspan class="val">Running · Philosophy · Chess</tspan></text>
@@ -96,12 +96,12 @@
   <text x="422" y="234" font-size="13.5"><tspan class="key">Repos</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="val">48</tspan></text>
   <text x="690" y="234" font-size="13.5" fill="#30363d">│</text>
   <text x="708" y="234" font-size="13.5"><tspan class="key">Stars</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="val">49</tspan></text>
-  <text x="422" y="256" font-size="13.5"><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ............... </tspan><tspan class="val">515</tspan></text>
+  <text x="422" y="256" font-size="13.5"><tspan class="key">Commits (1y)</tspan>:<tspan class="cc"> ............... </tspan><tspan class="val">516</tspan></text>
   <text x="690" y="256" font-size="13.5" fill="#30363d">│</text>
   <text x="708" y="256" font-size="13.5"><tspan class="key">Followers</tspan>:<tspan class="cc"> ..................... </tspan><tspan class="val">2</tspan></text>
   <text x="422" y="278" font-size="13.5"><tspan class="key">Pull Req</tspan>:<tspan class="cc"> .................... </tspan><tspan class="val">17</tspan></text>
   <text x="690" y="278" font-size="13.5" fill="#30363d">│</text>
-  <text x="708" y="278" font-size="13.5"><tspan class="key">Issues</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="val">5</tspan></text>
+  <text x="708" y="278" font-size="13.5"><tspan class="key">Issues</tspan>:<tspan class="cc"> ........................ </tspan><tspan class="val">8</tspan></text>
 
   <text x="422" y="306" font-size="13.5" fill="#ffa657">Activity (24w)</text>
     <rect x="562.0" y="301.2" width="11" height="7.8" rx="1.5" fill="#3fb950"/>
@@ -127,7 +127,7 @@
     <rect x="898.5" y="306.0" width="11" height="3.0" rx="1.5" fill="#3fb950"/>
     <rect x="915.3" y="293.0" width="11" height="16.0" rx="1.5" fill="#58a6ff"/>
     <rect x="932.2" y="303.4" width="11" height="5.6" rx="1.5" fill="#3fb950"/>
-    <rect x="949.0" y="302.1" width="11" height="6.9" rx="1.5" fill="#3fb950"/>
+    <rect x="949.0" y="300.8" width="11" height="8.2" rx="1.5" fill="#3fb950"/>
 
   <text x="422" y="338" font-size="13.5" fill="#ffa657">Languages</text>
   <g clip-path="url(#langClip)">
