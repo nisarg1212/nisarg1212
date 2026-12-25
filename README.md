@@ -10,6 +10,6 @@ Turning curious ideas into real products. Open to Software Engineering & similar
 
 - **[Afterfiveyears.life](https://afterfiveyears.life)** — See the future your current path is quietly building
 - **[StackX](https://stackxapp.com/cli)** — Local-first AI config auditor
-- **[nisarg.works](https://nisarg.works)** — portfolio
+- **[nisarg.works](https://nisarg.works)** — portfolio site
 
 <p align="center"><sub>Auto-updated live via GitHub Actions</sub></p>
