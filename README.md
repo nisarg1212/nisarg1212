@@ -6,8 +6,7 @@
   </picture>
 </div>
 
-Turning curious ideas into real products. Open to Software Engineering & similar roles (preferably remote).
-
+Shipping full-stack web products and local-first AI developer tools. Open to select engineering teams.
 - **[Afterfiveyears.life](https://afterfiveyears.life)** — See the future your current path is quietly building
 - **[StackX](https://stackxapp.com/cli)** — Local-first AI config auditor
 - **[nisarg.works](https://nisarg.works)** — portfolio site
